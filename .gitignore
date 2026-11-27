@@ -1,0 +1,30 @@
+# Compiled programs
+build/
+
+# Database and master files
+*.dat
+*.dat.*
+
+# Shared libraries
+*.so
+*.dylib
+
+# Backups
+*BACKUP*
+*.bak
+*.tmp
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Local master files and generated output
+output/
+input/
+test-data/
+backup/
+
+# Local editor configuration
+zapp.yaml

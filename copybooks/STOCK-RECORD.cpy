@@ -1,0 +1,8 @@
+
+       01 STOCK-RECORD.
+          05 STOCK-NUMBER PIC 9(7).
+          05 QTY-IN-STOCK PIC 9(5).
+          05 STOCK-PRICE PIC 9(4)V99.
+          05 REORDER-LEVEL PIC 9(3).
+          05 REORDER-QTY PIC 9(5).
+          05 SUPPLIER-NUMBER PIC X(4).
